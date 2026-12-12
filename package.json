@@ -1,0 +1,9 @@
+﻿{
+  "name": "masonry-height-repro",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": { "dev": "vite", "build": "vite build" },
+  "dependencies": { "antd": "6.7.2", "react": "18.3.1", "react-dom": "18.3.1" },
+  "devDependencies": { "vite": "6.3.5" }
+}
